@@ -1,4 +1,4 @@
-# Sentiment Analysis and Natural Language Processing for Marketing
+# Sentiment Analysis and Natural Language Processing 
 I'm keeping my documents/source codes related to this Manning live project.
 
 From the project summary:
