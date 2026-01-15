@@ -65,7 +65,5 @@ As part of a startup’s growth hacking strategy, we aim to:
 
 ---
 
-## 👤 Author
-**Randeep Raj**  
-Data Science & Machine Learning Enthusiast  
+
 
