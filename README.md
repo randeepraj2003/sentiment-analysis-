@@ -1,6 +1,8 @@
 # Sentiment Analysis and Natural Language Processing 
 
-# summaryThis repository contains documents, notebooks, and source code for a **Manning Live Project** focused on **Sentiment Analysis and NLP for Marketing**.  
+# summary
+
+This repository contains documents, notebooks, and source code for a **Manning Live Project** focused on **Sentiment Analysis and NLP for Marketing**.  
 The project simulates a real-world scenario where an **NLP Specialist** works with a **Growth Hacking Team** to analyze customer reviews of video games.
 Your task as an NLP Specialist on the Growth Hacking Team is the following:
 - Download the dataset of Amazon reviews.
@@ -14,7 +16,7 @@ Your task as an NLP Specialist on the Growth Hacking Team is the following:
 
 ---
 
-##   Objective
+##  Project Objective
 The goal is to analyze **Amazon video game reviews** to understand:
 - What customers like and dislike about video games
 - How sentiment in text aligns with review ratings
