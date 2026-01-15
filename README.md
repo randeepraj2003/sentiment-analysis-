@@ -1,12 +1,21 @@
 # Sentiment Analysis and Natural Language Processing 
 
-This repository contains documents, notebooks, and source code for a **Manning Live Project** focused on **Sentiment Analysis and NLP for Marketing**.  
+# summaryThis repository contains documents, notebooks, and source code for a **Manning Live Project** focused on **Sentiment Analysis and NLP for Marketing**.  
 The project simulates a real-world scenario where an **NLP Specialist** works with a **Growth Hacking Team** to analyze customer reviews of video games.
+Your task as an NLP Specialist on the Growth Hacking Team is the following:
+- Download the dataset of Amazon reviews.
+- Create your own dataset from the Amazon reviews.
+- Decide whether people like or dislike the video game they bought. Label each review with a sentiment score between -1 and 1.
+- Check the performance of your sentiment analyzer by comparing the sentiment scores with the review ratings.
+- Evaluate the performance of your sentiment analyzer and find out if you managed to correctly label the reviews.
+- Try out other methods of sentiment analysis. Explore how people evaluate the video game they purchased by classifying the reviews as positive, negative, and neutral.
+
+
 
 ---
 
-##  Project Objective
-The goal of this project is to analyze **Amazon video game reviews** to understand:
+##   Objective
+The goal is to analyze **Amazon video game reviews** to understand:
 - What customers like and dislike about video games
 - How sentiment in text aligns with review ratings
 - How NLP-driven insights can support **marketing and growth strategies**
@@ -25,7 +34,7 @@ As part of a startup’s growth hacking strategy, we aim to:
 - **Source:** Amazon Reviews Dataset (Video Games – 5-core subset)
 - **Format:** JSON
 - Reviews are labeled with sentiment scores between **-1 (negative)** and **1 (positive)**
-
+-  Download the zipped json file of the category of video games 5 core, which can be found under the title Small subsets for experimentation. Once the download is complete, extract the file
 ---
 
 ##  Techniques & Tools Used
